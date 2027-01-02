@@ -1462,6 +1462,7 @@
 +.dule.cc
 +.dute.me
 +.dwq.com
++.dwz0.cc
 +.dxgg.co
 +.dxy.com
 +.dxy.net
@@ -8304,6 +8305,7 @@
 +.wjyh.com
 +.wjyw.com
 +.wk78.com
++.wkfm.net
 +.wksc.com
 +.wkzf.com
 +.wkzk.com
@@ -10577,6 +10579,7 @@
 +.5bite.com
 +.5ccic.com
 +.5cpod.com
++.5dinc.com
 +.5ding.com
 +.5ewin.com
 +.5fwan.com
@@ -17718,6 +17721,7 @@
 +.kd315.com
 +.kdadj.com
 +.kdcnu.com
++.kdfpy.com
 +.kdhaf.com
 +.kdige.com
 +.kdlgs.com
@@ -34369,6 +34373,7 @@
 +.huayou.com
 +.huayug.com
 +.huayun.com
++.huazan.com
 +.huazhu.com
 +.hubwiz.com
 +.hucais.com
@@ -37629,6 +37634,7 @@
 +.micecn.com
 +.michoi.com
 +.micode.net
++.microad.jp
 +.micyjz.com
 +.mideav.com
 +.midian.com
@@ -38061,6 +38067,7 @@
 +.naruto.red
 +.narwal.com
 +.nas-ya.com
++.nassch.com
 +.nasyeo.com
 +.nasyun.com
 +.nat123.com
@@ -39865,6 +39872,7 @@
 +.rngmoe.com
 +.roadhb.com
 +.roadqu.com
++.roai.cloud
 +.roaing.com
 +.robook.com
 +.roboxx.ltd
@@ -39920,6 +39928,7 @@
 +.rtfcpa.com
 +.rtfund.com
 +.rtfzfl.com
++.rtnsvc.com
 +.rtsaas.com
 +.rtxapp.com
 +.rtyxpt.com
@@ -41978,6 +41987,7 @@
 +.teandy.com
 +.tebiao.net
 +.tebie6.com
++.tec-do.com
 +.tecbbs.com
 +.techan.com
 +.techo.chat
@@ -43738,6 +43748,7 @@
 +.xf1233.com
 +.xf24ms.com
 +.xfb315.com
++.xfb365.com
 +.xfdown.com
 +.xfinfr.com
 +.xflapp.com
@@ -43814,6 +43825,7 @@
 +.xiangw.com
 +.xiangyi.co
 +.xianpp.com
++.xianyu.com
 +.xiaoa.name
 +.xiaoac.com
 +.xiaoao.com
@@ -45044,6 +45056,7 @@
 +.yunlsp.com
 +.yunlucn.cc
 +.yunmai.com
++.yunmu.plus
 +.yunnan.vip
 +.yunnao.com
 +.yunpan.com
@@ -45862,6 +45875,7 @@
 +.zmkmex.com
 +.zmndjm.com
 +.zmnedu.com
++.zmoyun.com
 +.zmtqsh.com
 +.zncmjt.com
 +.zndata.com
@@ -48566,6 +48580,7 @@ o.pki.goog
 +.castelu.com
 +.castyum.com
 +.casvino.com
++.catarc.tech
 +.caticgz.com
 +.caticol.com
 +.catofes.com
@@ -50501,6 +50516,7 @@ o.pki.goog
 +.ezhicai.com
 +.ezhiwan.com
 +.ezhupei.com
++.ezijing.com
 +.ezlippi.com
 +.ezreal.cool
 +.eztvnet.com
@@ -52909,6 +52925,7 @@ o.pki.goog
 +.iflying.com
 +.iflyink.com
 +.iflyiot.com
++.iflypix.com
 +.iflyrec.com
 +.iflysec.com
 +.iflytck.com
@@ -53965,6 +53982,7 @@ o.pki.goog
 +.kanrang.net
 +.kanshu5.net
 +.kanshu58.cc
++.kantai8.com
 +.kantsuu.com
 +.kanturj.com
 +.kanv7k.live
@@ -55128,6 +55146,7 @@ o.pki.goog
 +.mice-gz.org
 +.michong.com
 +.micro-x.net
++.microad.net
 +.microbt.com
 +.microwu.com
 +.microzl.com
@@ -56439,6 +56458,7 @@ o.pki.goog
 +.qingting.fm
 +.qingxun.com
 +.qingyun.com
++.qingyxr.com
 +.qinheng.com
 +.qiniucc.com
 +.qiniucs.com
@@ -57153,6 +57173,7 @@ o.pki.goog
 +.shangdu.com
 +.shangdu.net
 +.shangluo.co
++.shangou.com
 +.shangpo.com
 +.shangwb.com
 +.shanhuu.com
@@ -57651,6 +57672,7 @@ o.pki.goog
 +.springx.fun
 +.sprixin.com
 +.spsb114.com
++.spsspro.com
 +.spthome.com
 +.spvtime.com
 +.spyouxi.com
@@ -60733,6 +60755,7 @@ o.pki.goog
 +.yxjuren.com
 +.yxkjlcd.com
 +.yxqiche.com
++.yxtv.online
 +.yxxgame.com
 +.yxxzbox.com
 +.yxyclub.com
@@ -69110,6 +69133,7 @@ c.admob.com
 +.mingdejx.com
 +.mingjian.com
 +.minglian.com
++.mingluji.com
 +.mingpian.biz
 +.mingpian.net
 +.mingsoft.net
@@ -69489,6 +69513,7 @@ c.admob.com
 +.nicewatch.cc
 +.nicotine.vip
 +.niegoweb.com
++.nihaocdn.com
 +.nikefans.com
 +.nikke-de.com
 +.nikke-en.com
@@ -69836,6 +69861,7 @@ c.admob.com
 +.ozouckzr.com
 +.p-dragon.com
 +.pabulika.com
++.packyapi.com
 +.paibaohy.com
 +.paibo365.com
 +.paihang8.com
@@ -74148,6 +74174,7 @@ c.admob.com
 +.yongheyl.com
 +.yongridt.com
 +.yonkersz.com
++.yonsuite.com
 +.yonyougx.com
 +.yonyouoa.com
 +.yonyouup.com
@@ -75387,6 +75414,7 @@ www.pxcc.com
 +.adtchrome.com
 +.adtianmai.com
 +.adunicorn.com
++.advantagex.co
 +.adveteran.com
 +.adwangmai.com
 +.adwintech.com
@@ -75927,6 +75955,7 @@ www.pxcc.com
 +.bigbigwon.com
 +.bigbrosci.com
 +.bigdatacq.com
++.bigdataxy.com
 +.bigerdata.com
 +.bigerwall.com
 +.bigeshuju.com
@@ -77596,6 +77625,7 @@ www.pxcc.com
 +.ennovabio.com
 +.enterdesk.com
 +.enterdesk.net
++.eodeliver.com
 +.eoemarket.com
 +.eoemarket.net
 +.eonlytech.com
@@ -80076,6 +80106,7 @@ www.pxcc.com
 +.kindobest.com
 +.king-rain.com
 +.kingcloud.com
++.kingdeect.com
 +.kingdelgc.com
 +.kingfulai.com
 +.kingliton.com
@@ -80324,6 +80355,7 @@ www.pxcc.com
 +.leigodjsq.com
 +.leimudata.com
 +.leishouwin.cc
++.leisudata.com
 +.leitaibio.com
 +.leitingcn.com
 +.lejuliang.com
@@ -84142,6 +84174,7 @@ www.pxcc.com
 +.xiaomuzhi.com
 +.xiaoniu66.com
 +.xiaoniuds.com
++.xiaopeng.link
 +.xiaoqinre.com
 +.xiaoqiumi.com
 +.xiaoqiweb.com
@@ -84839,6 +84872,7 @@ www.pxcc.com
 +.yuncdn263.com
 +.yunchuan.info
 +.yundaomen.com
++.yundeeiot.com
 +.yundongit.com
 +.yunduncdn.com
 +.yundundns.com
@@ -86813,6 +86847,7 @@ recaptcha.net
 +.colahotpot.com
 +.colourlife.com
 +.companydns.com
++.compass-fit.jp
 +.complemeny.com
 +.computer26.com
 +.comway-mro.com
@@ -89034,6 +89069,7 @@ recaptcha.net
 +.kindredous.com
 +.kingandkey.com
 +.kingdee.com.tw
++.kingdeepay.com
 +.kingdeeyun.com
 +.kingjin-sh.com
 +.kingmagnet.com
@@ -89653,6 +89689,7 @@ recaptcha.net
 +.miniapp360.com
 +.minihaowan.com
 +.mininglamp.com
++.miniscloud.com
 +.minisforum.com
 +.minixiazai.com
 +.minor-tech.com
@@ -89701,6 +89738,7 @@ recaptcha.net
 +.movit-tech.com
 +.moxiaoying.com
 +.moxingfans.com
++.moyincloud.com
 +.mozartsemi.com
 +.mozhenzhen.com
 +.mpaascloud.com
@@ -93337,6 +93375,7 @@ gstatic-cn.com
 +.astrobox.online
 +.atom-hitech.com
 +.atomhike-en.com
++.attrifytech.com
 +.audiofamily.net
 +.audiowellzq.com
 +.austargroup.com
@@ -97044,6 +97083,7 @@ gstatic-cn.com
 +.tianhejiayi.com
 +.tianhepiano.com
 +.tianheplaza.com
++.tianheshiye.com
 +.tianhuixile.com
 +.tianjiachem.com
 +.tianjimedia.com
@@ -98692,6 +98732,7 @@ www.gstatic.com
 +.biaoshixinyi.com
 +.biaozhaozhao.com
 +.bidizhaobiao.com
++.bidmatrixdsp.com
 +.big-shanghai.com
 +.bigdata-expo.org
 +.bigdatastudy.net
@@ -98882,6 +98923,7 @@ www.gstatic.com
 +.cherymanuals.com
 +.chexiaoliang.net
 +.chezhuzhinan.com
++.chiffonmai.cloud
 +.china-baiyun.com
 +.china-biding.com
 +.china-caihua.com
@@ -99594,6 +99636,7 @@ www.gstatic.com
 +.hailongfoods.com
 +.haimacloudpc.com
 +.hainanlawyer.org
++.hainanyuanyu.com
 +.hainanzuojia.com
 +.haipinggroup.com
 +.haisenyouxi8.com
@@ -102824,6 +102867,7 @@ tools.google.com
 +.headingfilter.com
 +.headphoneclub.com
 +.healthcareyun.com
++.healthlinkiot.com
 +.hebinhospital.com
 +.hebpolicycube.com
 +.hechangshipin.com
@@ -104370,6 +104414,7 @@ local.adguard.org
 +.accurate-china.com
 +.adguardprivate.com
 +.aeonmall-china.com
++.agentos-worker.net
 +.aichangbaishan.com
 +.airleaderchina.com
 +.airstarfinance.com
@@ -106116,6 +106161,7 @@ time.xtracloud.net
 +.hengqinmarathon.com
 +.hengtongzhineng.com
 +.hexin-puleather.com
++.heytapvideomode.com
 +.highlightoptics.com
 +.highlionceramic.com
 +.hk-tencentclb.cloud
@@ -107241,6 +107287,7 @@ wear.googleapis.com
 +.xn--vhq3mr8b802a.net
 +.xuanxiaozhuanjia.com
 +.xujinhuancaishui.com
++.xunfeihealthcare.com
 +.yancheng-culture.com
 +.yangshengtang123.com
 +.yantai-chuanpiao.com
